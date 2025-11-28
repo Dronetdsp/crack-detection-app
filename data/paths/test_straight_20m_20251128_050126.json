@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "name": "test_straight_20m",
+    "description": "20m 직선 경로",
+    "created_at": "2025-11-28T05:01:26.701318",
+    "environment": "cabbage_field",
+    "total_length": 20.0,
+    "num_waypoints": 5,
+    "path_type": "straight",
+    "num_turns": 0,
+    "turn_width": null
+  },
+  "waypoints": [
+    {
+      "x": 0.0,
+      "y": 0.0,
+      "heading": 0.0,
+      "speed": 1.0,
+      "timestamp": 0.0,
+      "metadata": {}
+    },
+    {
+      "x": 5.0,
+      "y": 0.0,
+      "heading": 0.0,
+      "speed": 1.0,
+      "timestamp": 1.0,
+      "metadata": {}
+    },
+    {
+      "x": 10.0,
+      "y": 0.0,
+      "heading": 0.0,
+      "speed": 1.0,
+      "timestamp": 2.0,
+      "metadata": {}
+    },
+    {
+      "x": 15.0,
+      "y": 0.0,
+      "heading": 0.0,
+      "speed": 1.0,
+      "timestamp": 3.0,
+      "metadata": {}
+    },
+    {
+      "x": 20.0,
+      "y": 0.0,
+      "heading": 0.0,
+      "speed": 1.0,
+      "timestamp": 4.0,
+      "metadata": {}
+    }
+  ]
+}

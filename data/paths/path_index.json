@@ -1,0 +1,22 @@
+{
+  "paths": [
+    {
+      "name": "test_straight_20m",
+      "filepath": "data/paths/test_straight_20m_20251128_050126.json",
+      "created_at": "2025-11-28T05:01:26.701318",
+      "environment": "cabbage_field",
+      "path_type": "straight",
+      "num_waypoints": 5,
+      "total_length": 20.0
+    },
+    {
+      "name": "test_turn_path_3turns",
+      "filepath": "data/paths/test_turn_path_3turns_20251128_050126.json",
+      "created_at": "2025-11-28T05:01:26.715082",
+      "environment": "cabbage_field",
+      "path_type": "turn",
+      "num_waypoints": 350,
+      "total_length": 47.06737285454986
+    }
+  ]
+}
